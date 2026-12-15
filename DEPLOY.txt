@@ -1,0 +1,16 @@
+CINTELLY GITHUB PAGES DEPLOYMENT
+
+This build is configured specifically for:
+https://wills3tech.github.io/Cintelly/
+
+Upload the contents of this folder to the root of the Cintelly repository.
+Do not put them inside another folder.
+
+GitHub Pages settings:
+- Source: Deploy from a branch
+- Branch: main
+- Folder: / (root)
+
+No GitHub Actions workflow is required.
+The build includes project-scoped asset paths, PWA manifests, service worker,
+404 fallback, and .nojekyll.
