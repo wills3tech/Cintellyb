@@ -1,5 +1,0 @@
-CINTELLY FINAL DEPLOYMENT
-
-This folder is a clean static production build. It contains no Manus runtime files.
-Upload the contents of this folder to your hosting provider so index.html is at the site root.
-Use HTTPS for PWA installation.
